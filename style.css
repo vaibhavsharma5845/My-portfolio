@@ -1,0 +1,410 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+.nav-buttons button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    margin-left: 5px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* HOME SECTION */
+
+.home {
+    min-height: 80vh;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 620px;
+}
+
+.welcome {
+    color: #38bdf8;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #38bdf8;
+}
+
+.home h2 {
+    margin-bottom: 18px;
+    font-size: 23px;
+}
+
+.home-content p {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+}
+
+/* PROFILE PHOTO */
+
+.profile-box {
+    text-align: center;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    min-width: 240px;
+}
+
+.profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 70%;
+    border: 4px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+.profile-box p {
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+
+.about-box {
+    max-width: 800px;
+    margin: auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    color: #cbd5e1;
+}
+
+/* EDUCATION */
+
+.education-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background: #1e293b;
+    border-radius: 12px;
+}
+
+.education-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.skill {
+    background: #1e293b;
+    padding: 18px 30px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+}
+
+/* PROJECTS */
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.project-card {
+    background: #1e293b;
+    width: 280px;
+    padding: 28px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+.project-card span {
+    display: block;
+    margin-top: 15px;
+    color: #38bdf8;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+}
+
+.contact-details {
+    background: #1e293b;
+    padding: 22px;
+    margin-top: 20px;
+    border-radius: 10px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.contact-details p {
+    margin: 10px 0;
+}
+
+.contact-details a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    padding: 14px;
+    border: 1px solid #334155;
+    border-radius: 7px;
+    background: #1e293b;
+    color: white;
+}
+
+.contact-box textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#form-status {
+    color: #38bdf8;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+/* LIGHT MODE */
+
+body.light-mode {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.light-mode header,
+.light-mode footer {
+    background: #e2e8f0;
+}
+
+.light-mode .nav-links a {
+    color: #0f172a;
+}
+
+.light-mode .profile-box,
+.light-mode .about-box,
+.light-mode .education-card,
+.light-mode .skill,
+.light-mode .project-card,
+.light-mode .contact-details {
+    background: white;
+    color: #0f172a;
+}
+
+.light-mode .home-content p,
+.light-mode .project-card p,
+.light-mode .profile-box p,
+.light-mode .about-box,
+.light-mode footer {
+    color: #334155;
+}
+
+.light-mode .contact-box input,
+.light-mode .contact-box textarea {
+    background: white;
+    color: #0f172a;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    header {
+        padding: 16px 5%;
+    }
+
+    #menu-toggle {
+        display: inline-block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #111827;
+        flex-direction: column;
+        align-items: center;
+        padding: 22px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .light-mode .nav-links {
+        background: #e2e8f0;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .home h1 {
+        font-size: 27px;
+    }
+
+    .profile-box {
+        width: 100%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vaibhav Sharma | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Vaibhav<span>.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button id="theme-toggle">☀️</button>
+                <button id="menu-toggle">☰</button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Vaibhav Sharma</span></h1>
+
+            <h2>B.Tech Computer Science Student</h2>
+
+            <p>
+                I am passionate about programming,
+                web development and learning new technologies.
+                I enjoy creating useful and creative websites.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+
+        </div>
+
+        <div class="profile-box">
+
+            <img
+                src="images/profile.jpg"
+                alt="Vaibhav Sharma"
+                class="profile-image"
+            >
+
+            <h3>Vaibhav Sharma</h3>
+            <p>Computer Science Student</p>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+                Hello! My name is Vaibhav Sharma.
+                I am pursuing Bachelor of Technology
+                in Computer Science and Engineering.
+
+                I am interested in programming, technology
+                and website development. My goal is to
+                improve my technical skills and become
+                a successful software developer.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+
+        <h2>My Education</h2>
+
+        <div class="education-card">
+
+            <h3>Bachelor of Technology (B.Tech)</h3>
+
+            <p>Computer Science and Engineering</p>
+            <p>RGPV Affiliated College</p>
+            <p>Currently Pursuing</p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">C Programming</div>
+            <div class="skill">C++</div>
+            <div class="skill">Problem Solving</div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal website to display my
+                    introduction, skills and projects.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Calculator</h3>
+
+                <p>
+                    A simple calculator for performing
+                    basic mathematical calculations.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+
+                <p>
+                    A project concept for managing
+                    student information.
+                </p>
+
+                <span>Programming</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+
+            <p>You can connect with me through:</p>
+
+            <div class="contact-details">
+
+                <p>
+                    Mobile:
+                    <a href="tel:7879497490">7879497490</a>
+                </p>
+
+                <p>
+                    Email:
+                    <a href="mailto:vaibhavsharma5636@gmail.com">
+                        vaibhavsharma5636@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/vaibhavsharma5845"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My GitHub Profile
+                    </a>
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My LinkedIn Profile
+                    </a>
+                </p>
+
+            </div>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="form-status"></p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Vaibhav Sharma | All Rights Reserved</p>
+        <p>Designed and Developed by Vaibhav Sharma</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
