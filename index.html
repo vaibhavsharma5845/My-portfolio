@@ -1,23 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Vaibhav Sharma | Portfolio</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Vaibhav.</div>
 
-            <h2 class="logo">Vaibhav<span>.</span></h2>
-
+        <nav>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -26,234 +22,145 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-            <div class="nav-buttons">
-                <button id="theme-toggle">☀️</button>
-                <button id="menu-toggle">☰</button>
-            </div>
-
         </nav>
+
+        <div class="nav-buttons">
+            <button id="theme-toggle">🌙</button>
+            <button id="menu-toggle">☰</button>
+        </div>
     </header>
 
-    <!-- Home -->
-    <section id="home" class="home">
+    <!-- Home Section -->
+    <section id="home" class="home section">
 
         <div class="home-content">
+            <h3>Hello, I am</h3>
 
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hello, I'm <span>Vaibhav Sharma</span></h1>
+            <h1>Vaibhav Sharma</h1>
 
             <h2>B.Tech Computer Science Student</h2>
 
             <p>
-                I am passionate about programming,
-                web development and learning new technologies.
-                I enjoy creating useful and creative websites.
+                I am a passionate computer science student
+                interested in web development and programming.
             </p>
 
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#contact" class="btn secondary">Contact Me</a>
-
+            <a href="#contact" class="btn">Contact Me</a>
         </div>
 
         <div class="profile-box">
-
             <img
-                src="images/profile.jpg"
+                src="profile.jpg"
                 alt="Vaibhav Sharma"
-                class="profile-image"
-            >
-
-            <h3>Vaibhav Sharma</h3>
-            <p>Computer Science Student</p>
-
+                class="profile-image">
         </div>
 
     </section>
 
-    <!-- About -->
+    <!-- About Section -->
     <section id="about" class="section">
-
         <h2>About Me</h2>
 
-        <div class="about-box">
-
-            <p>
-                Hello! My name is Vaibhav Sharma.
-                I am pursuing Bachelor of Technology
-                in Computer Science and Engineering.
-
-                I am interested in programming, technology
-                and website development. My goal is to
-                improve my technical skills and become
-                a successful software developer.
-            </p>
-
-        </div>
-
+        <p>
+            I am Vaibhav Sharma, a B.Tech Computer Science
+            Engineering student. I am interested in learning
+            new technologies, programming and web development.
+            My goal is to improve my technical skills and
+            become a successful software developer.
+        </p>
     </section>
 
-    <!-- Education -->
+    <!-- Education Section -->
     <section id="education" class="section">
-
         <h2>My Education</h2>
 
-        <div class="education-card">
-
+        <div class="card">
             <h3>Bachelor of Technology (B.Tech)</h3>
-
-            <p>Computer Science and Engineering</p>
+            <p>Computer Science Engineering</p>
             <p>RGPV Affiliated College</p>
             <p>Currently Pursuing</p>
-
         </div>
-
     </section>
 
-    <!-- Skills -->
+    <!-- Skills Section -->
     <section id="skills" class="section">
-
         <h2>My Skills</h2>
 
-        <div class="skills-container">
-
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">C Programming</div>
-            <div class="skill">C++</div>
-            <div class="skill">Problem Solving</div>
-
+        <div class="cards-container">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">C</div>
+            <div class="card">C++</div>
+            <div class="card">Problem Solving</div>
         </div>
-
     </section>
 
-    <!-- Projects -->
+    <!-- Projects Section -->
     <section id="projects" class="section">
-
         <h2>My Projects</h2>
 
-        <div class="project-container">
+        <div class="cards-container">
 
-            <div class="project-card">
+            <div class="card">
                 <h3>Portfolio Website</h3>
-
-                <p>
-                    A personal website to display my
-                    introduction, skills and projects.
-                </p>
-
-                <span>HTML | CSS | JavaScript</span>
+                <p>A personal website made using HTML, CSS and JavaScript.</p>
             </div>
 
-            <div class="project-card">
+            <div class="card">
                 <h3>Calculator</h3>
-
-                <p>
-                    A simple calculator for performing
-                    basic mathematical calculations.
-                </p>
-
-                <span>HTML | CSS | JavaScript</span>
+                <p>A basic calculator project.</p>
             </div>
 
-            <div class="project-card">
+            <div class="card">
                 <h3>Student Management System</h3>
-
-                <p>
-                    A project concept for managing
-                    student information.
-                </p>
-
-                <span>Programming</span>
+                <p>A project for managing student information.</p>
             </div>
 
         </div>
-
     </section>
 
-    <!-- Contact -->
+    <!-- Contact Section -->
     <section id="contact" class="section">
-
         <h2>Contact Me</h2>
 
-        <div class="contact-box">
+        <p>Mobile: 7879497490</p>
 
-            <p>You can connect with me through:</p>
+        <p>
+            Email:
+            <a href="mailto:vaibhavsharma5636@gmail.com">
+                vaibhavsharma5636@gmail.com
+            </a>
+        </p>
 
-            <div class="contact-details">
+        <p>
+            GitHub:
+            <a href="https://github.com/vaibhavsharma5845" target="_blank">
+                Visit GitHub
+            </a>
+        </p>
 
-                <p>
-                    Mobile:
-                    <a href="tel:7879497490">7879497490</a>
-                </p>
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
+               target="_blank">
+                Visit LinkedIn
+            </a>
+        </p>
 
-                <p>
-                    Email:
-                    <a href="mailto:vaibhavsharma5636@gmail.com">
-                        vaibhavsharma5636@gmail.com
-                    </a>
-                </p>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
 
-                <p>
-                    GitHub:
-                    <a href="https://github.com/vaibhavsharma5845"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        My GitHub Profile
-                    </a>
-                </p>
-
-                <p>
-                    LinkedIn:
-                    <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        My LinkedIn Profile
-                    </a>
-                </p>
-
-            </div>
-
-            <form id="contactForm">
-
-                <input
-                    type="text"
-                    id="name"
-                    placeholder="Your Name"
-                    required
-                >
-
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="Your Email"
-                    required
-                >
-
-                <textarea
-                    id="message"
-                    placeholder="Your Message"
-                    required
-                ></textarea>
-
-                <button type="submit" class="btn">
-                    Send Message
-                </button>
-
-            </form>
-
-            <p id="form-status"></p>
-
-        </div>
-
+        <p id="form-status"></p>
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Vaibhav Sharma | All Rights Reserved</p>
-        <p>Designed and Developed by Vaibhav Sharma</p>
+        <p>© 2026 Vaibhav Sharma. All Rights Reserved.</p>
     </footer>
 
     <script src="script.js"></script>
