@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,139 +10,183 @@
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header class="navbar">
-        <div class="logo">Vaibhav.</div>
+<header class="navbar">
+    <div class="logo">Vaibhav<span>.</span></div>
 
-        <nav>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
-        <div class="nav-buttons">
-            <button id="theme-toggle">🌙</button>
-            <button id="menu-toggle">☰</button>
-        </div>
-    </header>
+    <div class="nav-buttons">
+        <button id="theme-toggle" aria-label="Change theme">🌙</button>
+        <button id="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+</header>
 
-    <!-- Home Section -->
-    <section id="home" class="home section">
+<!-- HOME -->
+<section id="home" class="home section">
 
-        <div class="home-content">
-            <h3>Hello, I am</h3>
+    <div class="home-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-            <h1>Vaibhav Sharma</h1>
+        <h3>Hello, I'm</h3>
 
-            <h2>B.Tech Computer Science Student</h2>
+        <h1>Vaibhav <span>Sharma</span></h1>
 
-            <p>
-                I am a passionate computer science student
-                interested in web development and programming.
-            </p>
+        <h2>B.Tech Computer Science Student</h2>
 
-            <a href="#contact" class="btn">Contact Me</a>
-        </div>
+        <p>
+            I am passionate about programming, web development
+            and learning new technologies. I love turning ideas
+            into simple and useful projects.
+        </p>
 
-        <div class="profile-box">
-            <img
-                src="profile.jpg"
-                alt="Vaibhav Sharma"
-                class="profile-image">
-        </div>
+        <a href="#contact" class="btn">Let's Connect →</a>
+    </div>
 
-    </section>
+    <div class="profile-box">
+        <div class="profile-decoration"></div>
+        <img src="profile.jpg" alt="Vaibhav Sharma" class="profile-image">
+    </div>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <h2>About Me</h2>
+</section>
 
+<!-- ABOUT -->
+<section id="about" class="section">
+    <p class="section-label">GET TO KNOW ME</p>
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about-card">
         <p>
             I am Vaibhav Sharma, a B.Tech Computer Science
-            Engineering student. I am interested in learning
-            new technologies, programming and web development.
-            My goal is to improve my technical skills and
-            become a successful software developer.
+            Engineering student at an RGPV affiliated college.
+            I am interested in programming, web development
+            and exploring new technologies.
+
+            My goal is to improve my technical knowledge,
+            develop practical projects and become a
+            successful software developer.
         </p>
-    </section>
+    </div>
+</section>
 
-    <!-- Education Section -->
-    <section id="education" class="section">
-        <h2>My Education</h2>
+<!-- EDUCATION -->
+<section id="education" class="section">
+    <p class="section-label">MY ACADEMIC JOURNEY</p>
+    <h2 class="section-title">My <span>Education</span></h2>
 
-        <div class="card">
-            <h3>Bachelor of Technology (B.Tech)</h3>
-            <p>Computer Science Engineering</p>
-            <p>RGPV Affiliated College</p>
-            <p>Currently Pursuing</p>
+    <div class="education-card card">
+        <div class="card-icon">🎓</div>
+        <h3>Bachelor of Technology</h3>
+        <h4>Computer Science Engineering</h4>
+        <p>RGPV Affiliated College</p>
+        <p class="status">Currently Pursuing</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <p class="section-label">WHAT I KNOW</p>
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="cards-container">
+        <div class="card skill-card">
+            <div class="card-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Web Structure</p>
         </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <h2>My Skills</h2>
-
-        <div class="cards-container">
-            <div class="card">HTML</div>
-            <div class="card">CSS</div>
-            <div class="card">JavaScript</div>
-            <div class="card">C</div>
-            <div class="card">C++</div>
-            <div class="card">Problem Solving</div>
+        <div class="card skill-card">
+            <div class="card-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Web Styling</p>
         </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-        <h2>My Projects</h2>
-
-        <div class="cards-container">
-
-            <div class="card">
-                <h3>Portfolio Website</h3>
-                <p>A personal website made using HTML, CSS and JavaScript.</p>
-            </div>
-
-            <div class="card">
-                <h3>Calculator</h3>
-                <p>A basic calculator project.</p>
-            </div>
-
-            <div class="card">
-                <h3>Student Management System</h3>
-                <p>A project for managing student information.</p>
-            </div>
-
+        <div class="card skill-card">
+            <div class="card-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Web Interaction</p>
         </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <h2>Contact Me</h2>
+        <div class="card skill-card">
+            <div class="card-icon">💻</div>
+            <h3>C</h3>
+            <p>Programming</p>
+        </div>
 
-        <p>Mobile: 7879497490</p>
+        <div class="card skill-card">
+            <div class="card-icon">⚙️</div>
+            <h3>C++</h3>
+            <p>Programming</p>
+        </div>
 
-        <p>
-            Email:
+        <div class="card skill-card">
+            <div class="card-icon">🧠</div>
+            <h3>Problem Solving</h3>
+            <p>Logical Thinking</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <p class="section-label">MY WORK</p>
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="cards-container">
+
+        <div class="card project-card">
+            <div class="card-icon">🌐</div>
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio website created using HTML, CSS and JavaScript.</p>
+            <span class="project-tag">HTML • CSS • JS</span>
+        </div>
+
+        <div class="card project-card">
+            <div class="card-icon">🧮</div>
+            <h3>Calculator</h3>
+            <p>A basic calculator project for performing mathematical operations.</p>
+            <span class="project-tag">Programming</span>
+        </div>
+
+        <div class="card project-card">
+            <div class="card-icon">📚</div>
+            <h3>Student Management System</h3>
+            <p>A project concept for managing student information.</p>
+            <span class="project-tag">Programming</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <p class="section-label">GET IN TOUCH</p>
+    <h2 class="section-title">Contact <span>Me</span></h2>
+
+    <div class="contact-card">
+        <p>📱 <strong>Mobile:</strong> 7879497490</p>
+
+        <p>✉️ <strong>Email:</strong>
             <a href="mailto:vaibhavsharma5636@gmail.com">
                 vaibhavsharma5636@gmail.com
             </a>
         </p>
 
-        <p>
-            GitHub:
+        <p>🐙 <strong>GitHub:</strong>
             <a href="https://github.com/vaibhavsharma5845" target="_blank">
                 Visit GitHub
             </a>
         </p>
 
-        <p>
-            LinkedIn:
+        <p>💼 <strong>LinkedIn:</strong>
             <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
                target="_blank">
                 Visit LinkedIn
@@ -152,18 +197,19 @@
             <input type="text" placeholder="Your Name" required>
             <input type="email" placeholder="Your Email" required>
             <textarea placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
+            <button type="submit" class="btn">Send Message →</button>
         </form>
 
         <p id="form-status"></p>
-    </section>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Vaibhav Sharma. All Rights Reserved.</p>
-    </footer>
+<footer>
+    <p>© 2026 Vaibhav Sharma | Designed with ❤️</p>
+</footer>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
+```
