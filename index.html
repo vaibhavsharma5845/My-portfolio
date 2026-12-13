@@ -1,215 +1,446 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vaibhav Sharma | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vaibhav Sharma - Computer Science Engineering student and aspiring developer. Explore my projects, skills and certificates.">
+  <meta name="theme-color" content="#080b18">
+  <title>Vaibhav Sharma | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+  <div class="page-glow glow-three"></div>
+  <div class="noise"></div>
 
-<header class="navbar">
-    <div class="logo">Vaibhav<span>.</span></div>
+  <!-- Navigation -->
+  <header class="header" id="top">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vaibhav<span class="logo-dot">.</span></span>
+      </a>
 
-    <nav>
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle"
+        aria-label="Switch to light theme" title="Change theme">
+        <span id="themeIcon">☼</span>
+      </button>
     </nav>
+  </header>
 
-    <div class="nav-buttons">
-        <button id="theme-toggle" aria-label="Change theme">🌙</button>
-        <button id="menu-toggle" aria-label="Open menu">☰</button>
-    </div>
-</header>
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="status-dot"></span>
+            Computer Science Engineering Student
+          </div>
 
-<!-- HOME -->
-<section id="home" class="home section">
+          <p class="eyebrow">HELLO, WORLD! I'M</p>
 
-    <div class="home-content">
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+          <h1 class="hero-title">
+            Vaibhav<br>
+            <span class="gradient-text">Sharma.</span>
+          </h1>
 
-        <h3>Hello, I'm</h3>
+          <h2 class="hero-subtitle">
+            I am an <span id="typingText">Aspiring Developer</span><span class="typing-cursor">|</span>
+          </h2>
 
-        <h1>Vaibhav <span>Sharma</span></h1>
+          <p class="hero-description">
+            I am a Computer Science Engineering student passionate about
+            technology, programming and building creative digital experiences.
+            I enjoy learning new skills and turning ideas into reality.
+          </p>
 
-        <h2>B.Tech Computer Science Student</h2>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work <span>↗</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Let's Connect <span>→</span>
+            </a>
+          </div>
 
-        <p>
-            I am passionate about programming, web development
-            and learning new technologies. I love turning ideas
-            into simple and useful projects.
-        </p>
+          <div class="hero-socials">
+            <a href="https://github.com/vaibhavsharma5845"
+              target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <span class="social-divider"></span>
+            <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
+              target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <span class="social-divider"></span>
+            <a href="mailto:vaibhavsharma5636@gmail.com">Email ↗</a>
+          </div>
+        </div>
 
-        <a href="#contact" class="btn">Let's Connect →</a>
-    </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
 
-    <div class="profile-box">
-        <div class="profile-decoration"></div>
-        <img src="profile.jpg" alt="Vaibhav Sharma" class="profile-image">
-    </div>
+          <div class="photo-card">
+            <div class="photo-topline">
+              <span class="photo-indicator"></span>
+              <span>DEVELOPER PROFILE</span>
+              <span class="photo-number">01 / 01</span>
+            </div>
 
-</section>
+            <div class="photo-frame">
+              <img src="images/profile.jpg"
+                alt="Vaibhav Sharma" class="profile-image">
+            </div>
 
-<!-- ABOUT -->
-<section id="about" class="section">
-    <p class="section-label">GET TO KNOW ME</p>
-    <h2 class="section-title">About <span>Me</span></h2>
+            <div class="photo-caption">
+              <div>
+                <strong>Vaibhav Sharma</strong>
+                <span>Computer Science Engineering</span>
+              </div>
+              <span class="caption-symbol">✳</span>
+            </div>
+          </div>
 
-    <div class="about-card">
-        <p>
-            I am Vaibhav Sharma, a B.Tech Computer Science
-            Engineering student at an RGPV affiliated college.
-            I am interested in programming, web development
-            and exploring new technologies.
+          <div class="floating-tag tag-code">
+            <span class="tag-icon">&lt;/&gt;</span>
+            <span>Code. Create. Learn.</span>
+          </div>
 
-            My goal is to improve my technical knowledge,
-            develop practical projects and become a
-            successful software developer.
-        </p>
-    </div>
-</section>
+          <div class="floating-tag tag-location">
+            <span class="tag-icon">✦</span>
+            <span>Always Learning</span>
+          </div>
+        </div>
+      </div>
 
-<!-- EDUCATION -->
-<section id="education" class="section">
-    <p class="section-label">MY ACADEMIC JOURNEY</p>
-    <h2 class="section-title">My <span>Education</span></h2>
+      <a href="#about" class="scroll-cue">
+        <span class="scroll-line"></span>
+        SCROLL TO EXPLORE
+      </a>
+    </section>
 
-    <div class="education-card card">
-        <div class="card-icon">🎓</div>
-        <h3>Bachelor of Technology</h3>
-        <h4>Computer Science Engineering</h4>
-        <p>RGPV Affiliated College</p>
-        <p class="status">Currently Pursuing</p>
-    </div>
-</section>
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>A little about <span class="gradient-text">my journey.</span></h2>
+          <p class="section-intro">
+            Every great developer starts with curiosity. This is where my
+            journey begins.
+          </p>
+        </div>
 
-<!-- SKILLS -->
-<section id="skills" class="section">
-    <p class="section-label">WHAT I KNOW</p>
-    <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="about-grid">
+          <div class="about-main glass-card reveal">
+            <span class="card-kicker">WHO I AM</span>
+            <h3>Learning today.<br><span class="gradient-text">Building tomorrow.</span></h3>
+            <p>
+              I am pursuing B.Tech in Computer Science Engineering at an
+              RGPV-affiliated college. I am interested in programming,
+              web development and problem solving.
+            </p>
+            <p>
+              I believe in learning by doing. I enjoy exploring new
+              technologies, practising coding and improving my skills
+              through projects.
+            </p>
+            <a href="#skills" class="text-link">Discover my skills <span>↗</span></a>
+          </div>
 
-    <div class="cards-container">
-        <div class="card skill-card">
-            <div class="card-icon">🌐</div>
+          <div class="about-side">
+            <div class="info-card glass-card reveal">
+              <span class="info-icon">⌘</span>
+              <span class="info-label">EDUCATION</span>
+              <h3>B.Tech</h3>
+              <p>Computer Science Engineering</p>
+              <span class="info-foot">Currently pursuing</span>
+            </div>
+
+            <div class="info-card glass-card reveal">
+              <span class="info-icon">◈</span>
+              <span class="info-label">MY APPROACH</span>
+              <h3>Learn by doing</h3>
+              <p>Practice, experiment and improve every day.</p>
+              <span class="info-foot">Growth mindset</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / MY TOOLKIT</p>
+          <h2>Skills I'm <span class="gradient-text">developing.</span></h2>
+          <p class="section-intro">
+            Technologies and concepts I am learning and practising.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-symbol html-symbol">5</span>
             <h3>HTML</h3>
-            <p>Web Structure</p>
-        </div>
-
-        <div class="card skill-card">
-            <div class="card-icon">🎨</div>
+            <p>Web structure</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-symbol css-symbol">✳</span>
             <h3>CSS</h3>
-            <p>Web Styling</p>
-        </div>
-
-        <div class="card skill-card">
-            <div class="card-icon">⚡</div>
+            <p>Web styling</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-symbol js-symbol">JS</span>
             <h3>JavaScript</h3>
-            <p>Web Interaction</p>
-        </div>
-
-        <div class="card skill-card">
-            <div class="card-icon">💻</div>
+            <p>Web interactivity</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-symbol c-symbol">C</span>
             <h3>C</h3>
             <p>Programming</p>
-        </div>
-
-        <div class="card skill-card">
-            <div class="card-icon">⚙️</div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-symbol cpp-symbol">C++</span>
             <h3>C++</h3>
             <p>Programming</p>
-        </div>
-
-        <div class="card skill-card">
-            <div class="card-icon">🧠</div>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-symbol problem-symbol">⌘</span>
             <h3>Problem Solving</h3>
-            <p>Logical Thinking</p>
+            <p>Logical thinking</p>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- PROJECTS -->
-<section id="projects" class="section">
-    <p class="section-label">MY WORK</p>
-    <h2 class="section-title">My <span>Projects</span></h2>
-
-    <div class="cards-container">
-
-        <div class="card project-card">
-            <div class="card-icon">🌐</div>
-            <h3>Portfolio Website</h3>
-            <p>A personal portfolio website created using HTML, CSS and JavaScript.</p>
-            <span class="project-tag">HTML • CSS • JS</span>
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2>Things I've <span class="gradient-text">worked on.</span></h2>
+          <p class="section-intro">
+            A selection of projects that represent my learning journey.
+          </p>
         </div>
 
-        <div class="card project-card">
-            <div class="card-icon">🧮</div>
-            <h3>Calculator</h3>
-            <p>A basic calculator project for performing mathematical operations.</p>
-            <span class="project-tag">Programming</span>
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal">
+            <div class="project-visual visual-portfolio">
+              <div class="mini-browser">
+                <div class="browser-dots"><i></i><i></i><i></i></div>
+                <div class="mini-browser-content">
+                  <span>MY PORTFOLIO</span>
+                  <strong>Creative ideas.<br>Digital experiences.</strong>
+                  <div class="mini-browser-line"></div>
+                </div>
+              </div>
+              <span class="project-index">PROJECT 01</span>
+            </div>
+            <div class="project-info">
+              <div class="project-type">PERSONAL WEBSITE</div>
+              <h3>Portfolio Website</h3>
+              <p>A personal website to introduce myself and showcase my skills,
+                projects and certificates.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a href="https://vaibhavsharma5845.github.io/My-portfolio/"
+                target="_blank" rel="noopener noreferrer" class="project-link">
+                View Website <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-calculator">
+              <div class="calculator-art">
+                <div class="calc-display">123 + 456</div>
+                <div class="calc-keys">
+                  <span>7</span><span>8</span><span>9</span><span class="calc-accent">÷</span>
+                  <span>4</span><span>5</span><span>6</span><span class="calc-accent">×</span>
+                  <span>1</span><span>2</span><span>3</span><span class="calc-accent">−</span>
+                  <span>0</span><span>.</span><span class="calc-accent">=</span><span class="calc-accent">+</span>
+                </div>
+              </div>
+              <span class="project-index">PROJECT 02</span>
+            </div>
+            <div class="project-info">
+              <div class="project-type">WEB APPLICATION</div>
+              <h3>Calculator</h3>
+              <p>A calculator project created to practise programming and
+                interactive web interface development.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <span class="project-link project-note">Learning project</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-student">
+              <div class="student-art">
+                <div class="student-art-head">STUDENT OVERVIEW</div>
+                <div class="student-art-row"><span></span><i></i><b></b></div>
+                <div class="student-art-row"><span></span><i></i><b></b></div>
+                <div class="student-art-row"><span></span><i></i><b></b></div>
+                <div class="student-art-row"><span></span><i></i><b></b></div>
+              </div>
+              <span class="project-index">PROJECT 03</span>
+            </div>
+            <div class="project-info">
+              <div class="project-type">PROGRAMMING PROJECT</div>
+              <h3>Student Management System</h3>
+              <p>A project concept focused on organising student-related
+                information and practising programming logic.</p>
+              <div class="project-tags"><span>Programming</span><span>Logic</span></div>
+              <span class="project-link project-note">Learning project</span>
+            </div>
+          </article>
         </div>
-
-        <div class="card project-card">
-            <div class="card-icon">📚</div>
-            <h3>Student Management System</h3>
-            <p>A project concept for managing student information.</p>
-            <span class="project-tag">Programming</span>
-        </div>
-
-    </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-    <p class="section-label">GET IN TOUCH</p>
-    <h2 class="section-title">Contact <span>Me</span></h2>
-
-    <div class="contact-card">
-        <p>📱 <strong>Mobile:</strong> 7879497490</p>
-
-        <p>✉️ <strong>Email:</strong>
-            <a href="mailto:vaibhavsharma5636@gmail.com">
-                vaibhavsharma5636@gmail.com
-            </a>
+        <p class="project-disclaimer reveal">
+          Project descriptions are introductory summaries. Add a live link
+          or source-code link when you have a working version to share.
         </p>
+      </div>
+    </section>
 
-        <p>🐙 <strong>GitHub:</strong>
-            <a href="https://github.com/vaibhavsharma5845" target="_blank">
-                Visit GitHub
+    <!-- Certificates -->
+    <section class="section certificates-section" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / LEARNING & ACHIEVEMENTS</p>
+          <h2>Knowledge in <span class="gradient-text">progress.</span></h2>
+          <p class="section-intro">
+            Certificates from Infosys Springboard reflecting my learning journey.
+          </p>
+        </div>
+
+        <div class="certificates-grid">
+          <a class="certificate-card reveal"
+            href="certificates/javascript-certificate.jpg" target="_blank">
+            <div class="certificate-image">
+              <img src="certificates/javascript-certificate.jpg"
+                alt="Infosys Springboard JavaScript certificate">
+              <span class="certificate-open">↗ View certificate</span>
+            </div>
+            <div class="certificate-info">
+              <span class="certificate-provider">INFOSYS SPRINGBOARD</span>
+              <h3>JavaScript</h3>
+              <span class="certificate-link">Open certificate ↗</span>
+            </div>
+          </a>
+
+          <a class="certificate-card reveal"
+            href="certificates/html5-certificate.jpg" target="_blank">
+            <div class="certificate-image">
+              <img src="certificates/html5-certificate.jpg"
+                alt="Infosys Springboard HTML5 certificate">
+              <span class="certificate-open">↗ View certificate</span>
+            </div>
+            <div class="certificate-info">
+              <span class="certificate-provider">INFOSYS SPRINGBOARD</span>
+              <h3>HTML5 – The Language</h3>
+              <span class="certificate-link">Open certificate ↗</span>
+            </div>
+          </a>
+
+          <a class="certificate-card reveal"
+            href="certificates/css-certificate.jpg" target="_blank">
+            <div class="certificate-image">
+              <img src="certificates/css-certificate.jpg"
+                alt="Infosys Springboard Learning CSS certificate">
+              <span class="certificate-open">↗ View certificate</span>
+            </div>
+            <div class="certificate-info">
+              <span class="certificate-provider">INFOSYS SPRINGBOARD</span>
+              <h3>Learning CSS</h3>
+              <span class="certificate-link">Open certificate ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-decoration"></div>
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2>
+          <p class="contact-description">
+            I'm always interested in learning, connecting and exploring
+            opportunities to grow.
+          </p>
+
+          <a href="mailto:vaibhavsharma5636@gmail.com"
+            class="btn btn-primary contact-main-btn">
+            Say Hello <span>↗</span>
+          </a>
+
+          <div class="contact-details">
+            <a href="mailto:vaibhavsharma5636@gmail.com" class="contact-item">
+              <span class="contact-icon">✉</span>
+              <span><small>EMAIL</small>vaibhavsharma5636@gmail.com</span>
+              <b>↗</b>
             </a>
-        </p>
-
-        <p>💼 <strong>LinkedIn:</strong>
+            <a href="tel:7879497490" class="contact-item">
+              <span class="contact-icon">⌕</span>
+              <span><small>PHONE</small>7879497490</span>
+              <b>↗</b>
+            </a>
+            <a href="https://github.com/vaibhavsharma5845"
+              target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon">⌘</span>
+              <span><small>GITHUB</small>vaibhavsharma5845</span>
+              <b>↗</b>
+            </a>
             <a href="https://www.linkedin.com/in/vaibhav-sharma-491881380"
-               target="_blank">
-                Visit LinkedIn
+              target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon">in</span>
+              <span><small>LINKEDIN</small>Vaibhav Sharma</span>
+              <b>↗</b>
             </a>
-        </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <form id="contactForm">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn">Send Message →</button>
-        </form>
-
-        <p id="form-status"></p>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">V</span>
+        <span>Vaibhav<span class="logo-dot">.</span></span>
+      </a>
+      <p>Designed & built with curiosity. © <span id="currentYear"></span> Vaibhav Sharma.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
     </div>
-</section>
+  </footer>
 
-<footer>
-    <p>© 2026 Vaibhav Sharma | Designed with ❤️</p>
-</footer>
-
-<script src="script.js"></script>
-
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
 </body>
 </html>
-```
